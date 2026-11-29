@@ -11,6 +11,7 @@ cpp = meson.get_compiler('cpp')
 
 enki_dep = dependency('enki', required : true)
 threads_dep = dependency('threads', required : true)
+dbus_dep = dependency('dbus-1', required : false)
 m_dep = cc.find_library('m', required : true)
 
 vaxp_deps = [
@@ -18,6 +19,11 @@ vaxp_deps = [
   threads_dep,
   m_dep,
 ]
+
+if dbus_dep.found()
+  vaxp_deps += dbus_dep
+  add_project_arguments('-DVCPICKER_HAS_DBUS=1', language: ['c', 'cpp'])
+endif
 
 x11_dep = dependency('x11', required: false)
 if x11_dep.found()

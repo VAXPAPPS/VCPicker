@@ -16,8 +16,9 @@ int main(int argc, char** argv) {
     config.height      = 730;
     config.resizable   = false;
     config.enable_csd  = true;
+    config.enable_blur = true;
     config.app_id      = "org.vaxp.ColorPicker";
-    config.clear_color = 0x00000000; // Translucent native surface for rounded CSD
+    config.clear_color = enki::Colors::Transparent;
 
     std::string initial_hex = "#3584E4";
     if (argc > 1 && argv[1] != nullptr && argv[1][0] != '\0') {

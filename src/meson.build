@@ -1,5 +1,6 @@
 vaxp_src = files(
   'main.cpp',
+  'core/global_menu_exporter.cpp',
   'ui/vcpicker_app.cpp',
   'portal/screen_picker.cpp',
 )
