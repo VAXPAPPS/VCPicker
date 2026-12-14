@@ -1,0 +1,100 @@
+# VCPicker — Korean Translation (ko_KR)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — 컬러 하모니 스튜디오"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "활성 색상"
+
+msgid "Pick Screen"
+msgstr "화면에서 추출"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 대비 접근성"
+
+msgid "On White"
+msgstr "흰색 배경"
+
+msgid "On Black"
+msgstr "검은색 배경"
+
+msgid "{level} PASS"
+msgstr "{level} 통과"
+
+msgid "{level} FAIL"
+msgstr "{level} 실패"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "조화로운 색상 팔레트"
+
+msgid "Base"
+msgstr "기본"
+
+msgid "Complement"
+msgstr "보색"
+
+msgid "Analog +30°"
+msgstr "유사색 +30°"
+
+msgid "Analog -30°"
+msgstr "유사색 -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "파일"
+
+msgid "Pick Color from Screen"
+msgstr "화면에서 색상 추출"
+
+msgid "Quit"
+msgstr "종료"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "편집"
+
+msgid "Copy HEX"
+msgstr "HEX 복사"
+
+msgid "Copy RGB"
+msgstr "RGB 복사"
+
+msgid "Copy HSL"
+msgstr "HSL 복사"
+
+msgid "Copy HSV"
+msgstr "HSV 복사"
+
+msgid "Copy CMYK"
+msgstr "CMYK 복사"
+
+# Global Menu — View
+msgid "View"
+msgstr "보기"
+
+msgid "Theme: System"
+msgstr "테마: 시스템"
+
+msgid "Theme: Light"
+msgstr "테마: 라이트"
+
+msgid "Theme: Dark"
+msgstr "테마: 다크"
+
+msgid "Theme: Live Monet"
+msgstr "테마: 라이브 Monet"

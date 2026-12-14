@@ -1,0 +1,100 @@
+# VCPicker — Chinese (Traditional) Translation (zh_TW)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — 色彩和諧工作室"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "目前色彩"
+
+msgid "Pick Screen"
+msgstr "螢幕取色"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 對比度無障礙"
+
+msgid "On White"
+msgstr "白底對比"
+
+msgid "On Black"
+msgstr "黑底對比"
+
+msgid "{level} PASS"
+msgstr "{level} 通過"
+
+msgid "{level} FAIL"
+msgstr "{level} 未通過"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "和諧調色盤"
+
+msgid "Base"
+msgstr "基準色"
+
+msgid "Complement"
+msgstr "互補色"
+
+msgid "Analog +30°"
+msgstr "類似色 +30°"
+
+msgid "Analog -30°"
+msgstr "類似色 -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "檔案"
+
+msgid "Pick Color from Screen"
+msgstr "從螢幕取色"
+
+msgid "Quit"
+msgstr "結束"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "編輯"
+
+msgid "Copy HEX"
+msgstr "複製 HEX"
+
+msgid "Copy RGB"
+msgstr "複製 RGB"
+
+msgid "Copy HSL"
+msgstr "複製 HSL"
+
+msgid "Copy HSV"
+msgstr "複製 HSV"
+
+msgid "Copy CMYK"
+msgstr "複製 CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "檢視"
+
+msgid "Theme: System"
+msgstr "主題: 系統"
+
+msgid "Theme: Light"
+msgstr "主題: 淺色"
+
+msgid "Theme: Dark"
+msgstr "主題: 深色"
+
+msgid "Theme: Live Monet"
+msgstr "主題: 動態 Monet"

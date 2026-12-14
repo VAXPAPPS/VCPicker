@@ -1,0 +1,100 @@
+# VCPicker — Persian Translation (fa_IR)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — استودیوی هماهنگی رنگ"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "رنگ فعال"
+
+msgid "Pick Screen"
+msgstr "انتخاب از صفحه"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "دسترس‌پذیری کنتراست WCAG 2.1"
+
+msgid "On White"
+msgstr "روی پس‌زمینه سفید"
+
+msgid "On Black"
+msgstr "روی پس‌زمینه سیاه"
+
+msgid "{level} PASS"
+msgstr "{level} تأیید"
+
+msgid "{level} FAIL"
+msgstr "{level} ناموفق"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "پالت رنگ هماهنگ"
+
+msgid "Base"
+msgstr "پایه"
+
+msgid "Complement"
+msgstr "مکمل"
+
+msgid "Analog +30°"
+msgstr "همجوار +30°"
+
+msgid "Analog -30°"
+msgstr "همجوار -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "پرونده"
+
+msgid "Pick Color from Screen"
+msgstr "انتخاب رنگ از صفحه نمایش"
+
+msgid "Quit"
+msgstr "خروج"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Copy HEX"
+msgstr "کپی HEX"
+
+msgid "Copy RGB"
+msgstr "کپی RGB"
+
+msgid "Copy HSL"
+msgstr "کپی HSL"
+
+msgid "Copy HSV"
+msgstr "کپی HSV"
+
+msgid "Copy CMYK"
+msgstr "کپی CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "نما"
+
+msgid "Theme: System"
+msgstr "پوسته: سیستم"
+
+msgid "Theme: Light"
+msgstr "پوسته: روشن"
+
+msgid "Theme: Dark"
+msgstr "پوسته: تیره"
+
+msgid "Theme: Live Monet"
+msgstr "پوسته: مونت زنده"

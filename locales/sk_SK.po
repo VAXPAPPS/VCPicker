@@ -1,0 +1,100 @@
+# VCPicker — Slovak Translation (sk_SK)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Štúdio farebnej harmónie"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTÍVNA FARBA"
+
+msgid "Pick Screen"
+msgstr "Vybrať z obrazovky"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "PRÍSTUPNOSŤ KONTRASTU WCAG 2.1"
+
+msgid "On White"
+msgstr "Na bielej"
+
+msgid "On Black"
+msgstr "Na čiernej"
+
+msgid "{level} PASS"
+msgstr "{level} VYHOVUJE"
+
+msgid "{level} FAIL"
+msgstr "{level} NEVYHOVUJE"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONICKÁ PALETA FARIEB"
+
+msgid "Base"
+msgstr "Základná"
+
+msgid "Complement"
+msgstr "Doplnková"
+
+msgid "Analog +30°"
+msgstr "Analogická +30°"
+
+msgid "Analog -30°"
+msgstr "Analogická -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Súbor"
+
+msgid "Pick Color from Screen"
+msgstr "Vybrať farbu z obrazovky"
+
+msgid "Quit"
+msgstr "Ukončiť"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Upraviť"
+
+msgid "Copy HEX"
+msgstr "Kopírovať HEX"
+
+msgid "Copy RGB"
+msgstr "Kopírovať RGB"
+
+msgid "Copy HSL"
+msgstr "Kopírovať HSL"
+
+msgid "Copy HSV"
+msgstr "Kopírovať HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopírovať CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Zobraziť"
+
+msgid "Theme: System"
+msgstr "Téma: Systémová"
+
+msgid "Theme: Light"
+msgstr "Téma: Svetlá"
+
+msgid "Theme: Dark"
+msgstr "Téma: Tmavá"
+
+msgid "Theme: Live Monet"
+msgstr "Téma: Živý Monet"

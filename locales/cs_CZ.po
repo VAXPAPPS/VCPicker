@@ -1,0 +1,100 @@
+# VCPicker — Czech Translation (cs_CZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Studio barevné harmonie"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTIVNÍ BARVA"
+
+msgid "Pick Screen"
+msgstr "Vybrat z obrazovky"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "PŘÍSTUPNOST KONTRASTU WCAG 2.1"
+
+msgid "On White"
+msgstr "Na bílé"
+
+msgid "On Black"
+msgstr "Na černé"
+
+msgid "{level} PASS"
+msgstr "{level} VYHOVUJE"
+
+msgid "{level} FAIL"
+msgstr "{level} NEVYHOVUJE"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONICKÁ BAREVNÁ PALETA"
+
+msgid "Base"
+msgstr "Základní"
+
+msgid "Complement"
+msgstr "Doplňková"
+
+msgid "Analog +30°"
+msgstr "Analogická +30°"
+
+msgid "Analog -30°"
+msgstr "Analogická -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Soubor"
+
+msgid "Pick Color from Screen"
+msgstr "Vybrat barvu z obrazovky"
+
+msgid "Quit"
+msgstr "Ukončit"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Copy HEX"
+msgstr "Kopírovat HEX"
+
+msgid "Copy RGB"
+msgstr "Kopírovat RGB"
+
+msgid "Copy HSL"
+msgstr "Kopírovat HSL"
+
+msgid "Copy HSV"
+msgstr "Kopírovat HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopírovat CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Zobrazit"
+
+msgid "Theme: System"
+msgstr "Motiv: Systémový"
+
+msgid "Theme: Light"
+msgstr "Motiv: Světlý"
+
+msgid "Theme: Dark"
+msgstr "Motiv: Tmavý"
+
+msgid "Theme: Live Monet"
+msgstr "Motiv: Živý Monet"

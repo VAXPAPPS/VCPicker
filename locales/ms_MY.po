@@ -1,0 +1,100 @@
+# VCPicker — Malay Translation (ms_MY)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Studio Harmoni Warna"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "WARNA AKTIF"
+
+msgid "Pick Screen"
+msgstr "Pilih dari Skrin"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "KEBOLEHCAPAIAN KONTRAS WCAG 2.1"
+
+msgid "On White"
+msgstr "Pada Putih"
+
+msgid "On Black"
+msgstr "Pada Hitam"
+
+msgid "{level} PASS"
+msgstr "{level} LULUS"
+
+msgid "{level} FAIL"
+msgstr "{level} GAGAL"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "PALET WARNA HARMONI"
+
+msgid "Base"
+msgstr "Asas"
+
+msgid "Complement"
+msgstr "Pelengkap"
+
+msgid "Analog +30°"
+msgstr "Analog +30°"
+
+msgid "Analog -30°"
+msgstr "Analog -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fail"
+
+msgid "Pick Color from Screen"
+msgstr "Pilih Warna dari Skrin"
+
+msgid "Quit"
+msgstr "Keluar"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Copy HEX"
+msgstr "Salin HEX"
+
+msgid "Copy RGB"
+msgstr "Salin RGB"
+
+msgid "Copy HSL"
+msgstr "Salin HSL"
+
+msgid "Copy HSV"
+msgstr "Salin HSV"
+
+msgid "Copy CMYK"
+msgstr "Salin CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Paparan"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Cerah"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Monet Langsung"

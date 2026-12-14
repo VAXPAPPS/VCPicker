@@ -1,0 +1,100 @@
+# VCPicker — Croatian Translation (hr_HR)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Studio za harmoniju boja"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTIVNA BOJA"
+
+msgid "Pick Screen"
+msgstr "Odaberi sa zaslona"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 PRISTUPAČNOST KONTRASTA"
+
+msgid "On White"
+msgstr "Na bijeloj"
+
+msgid "On Black"
+msgstr "Na crnoj"
+
+msgid "{level} PASS"
+msgstr "{level} PROLAZI"
+
+msgid "{level} FAIL"
+msgstr "{level} NE PROLAZI"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONIČNA PALETA BOJA"
+
+msgid "Base"
+msgstr "Osnovna"
+
+msgid "Complement"
+msgstr "Komplementarna"
+
+msgid "Analog +30°"
+msgstr "Analogna +30°"
+
+msgid "Analog -30°"
+msgstr "Analogna -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Datoteka"
+
+msgid "Pick Color from Screen"
+msgstr "Odaberi boju sa zaslona"
+
+msgid "Quit"
+msgstr "Izlaz"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Copy HEX"
+msgstr "Kopiraj HEX"
+
+msgid "Copy RGB"
+msgstr "Kopiraj RGB"
+
+msgid "Copy HSL"
+msgstr "Kopiraj HSL"
+
+msgid "Copy HSV"
+msgstr "Kopiraj HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopiraj CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Prikaz"
+
+msgid "Theme: System"
+msgstr "Tema: Sustav"
+
+msgid "Theme: Light"
+msgstr "Tema: Svijetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamna"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Živi Monet"

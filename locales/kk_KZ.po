@@ -1,0 +1,100 @@
+# VCPicker — Kazakh Translation (kk_KZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Түстер үйлесімі студиясы"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "БЕЛСЕНДІ ТҮС"
+
+msgid "Pick Screen"
+msgstr "Экраннан таңдау"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 КОНТРАСТ ҚОЛЖЕТІМДІЛІГІ"
+
+msgid "On White"
+msgstr "Ақ фонда"
+
+msgid "On Black"
+msgstr "Қара фонда"
+
+msgid "{level} PASS"
+msgstr "{level} ӨТТІ"
+
+msgid "{level} FAIL"
+msgstr "{level} ӨТПЕДІ"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "ҮЙЛЕСІМДІ ТҮСТЕР ПАЛИТРАСЫ"
+
+msgid "Base"
+msgstr "Негізгі"
+
+msgid "Complement"
+msgstr "Толықтауыш"
+
+msgid "Analog +30°"
+msgstr "Аналог +30°"
+
+msgid "Analog -30°"
+msgstr "Аналог -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Файл"
+
+msgid "Pick Color from Screen"
+msgstr "Экраннан түс таңдау"
+
+msgid "Quit"
+msgstr "Шығу"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Өңдеу"
+
+msgid "Copy HEX"
+msgstr "HEX көшіру"
+
+msgid "Copy RGB"
+msgstr "RGB көшіру"
+
+msgid "Copy HSL"
+msgstr "HSL көшіру"
+
+msgid "Copy HSV"
+msgstr "HSV көшіру"
+
+msgid "Copy CMYK"
+msgstr "CMYK көшіру"
+
+# Global Menu — View
+msgid "View"
+msgstr "Көрініс"
+
+msgid "Theme: System"
+msgstr "Тақырып: Жүйе"
+
+msgid "Theme: Light"
+msgstr "Тақырып: Жарық"
+
+msgid "Theme: Dark"
+msgstr "Тақырып: Қараңғы"
+
+msgid "Theme: Live Monet"
+msgstr "Тақырып: Жанды Monet"

@@ -1,0 +1,100 @@
+# VCPicker — French Translation (fr_FR)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Studio d'harmonie des couleurs"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "COULEUR ACTIVE"
+
+msgid "Pick Screen"
+msgstr "Pipette écran"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "ACCESSIBILITÉ DU CONTRASTE WCAG 2.1"
+
+msgid "On White"
+msgstr "Sur blanc"
+
+msgid "On Black"
+msgstr "Sur noir"
+
+msgid "{level} PASS"
+msgstr "{level} CONFORME"
+
+msgid "{level} FAIL"
+msgstr "{level} NON CONFORME"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "PALETTE DE COULEURS HARMONIEUSE"
+
+msgid "Base"
+msgstr "Base"
+
+msgid "Complement"
+msgstr "Complémentaire"
+
+msgid "Analog +30°"
+msgstr "Analogue +30°"
+
+msgid "Analog -30°"
+msgstr "Analogue -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fichier"
+
+msgid "Pick Color from Screen"
+msgstr "Prélever une couleur à l'écran"
+
+msgid "Quit"
+msgstr "Quitter"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Édition"
+
+msgid "Copy HEX"
+msgstr "Copier HEX"
+
+msgid "Copy RGB"
+msgstr "Copier RGB"
+
+msgid "Copy HSL"
+msgstr "Copier HSL"
+
+msgid "Copy HSV"
+msgstr "Copier HSV"
+
+msgid "Copy CMYK"
+msgstr "Copier CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Affichage"
+
+msgid "Theme: System"
+msgstr "Thème : Système"
+
+msgid "Theme: Light"
+msgstr "Thème : Clair"
+
+msgid "Theme: Dark"
+msgstr "Thème : Sombre"
+
+msgid "Theme: Live Monet"
+msgstr "Thème : Monet dynamique"

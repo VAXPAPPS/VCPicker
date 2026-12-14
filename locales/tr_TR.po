@@ -1,0 +1,100 @@
+# VCPicker — Turkish Translation (tr_TR)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Renk Uyumu Stüdyosu"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "ETKİN RENK"
+
+msgid "Pick Screen"
+msgstr "Ekrandan Seç"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRAST ERİŞİLEBİLİRLİĞİ"
+
+msgid "On White"
+msgstr "Beyaz Üzerinde"
+
+msgid "On Black"
+msgstr "Siyah Üzerinde"
+
+msgid "{level} PASS"
+msgstr "{level} GEÇTİ"
+
+msgid "{level} FAIL"
+msgstr "{level} KALDI"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "UYUMLU RENK PALETİ"
+
+msgid "Base"
+msgstr "Temel"
+
+msgid "Complement"
+msgstr "Tamamlayıcı"
+
+msgid "Analog +30°"
+msgstr "Benzer +30°"
+
+msgid "Analog -30°"
+msgstr "Benzer -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Dosya"
+
+msgid "Pick Color from Screen"
+msgstr "Ekrandan Renk Seç"
+
+msgid "Quit"
+msgstr "Çıkış"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Düzen"
+
+msgid "Copy HEX"
+msgstr "HEX Kopyala"
+
+msgid "Copy RGB"
+msgstr "RGB Kopyala"
+
+msgid "Copy HSL"
+msgstr "HSL Kopyala"
+
+msgid "Copy HSV"
+msgstr "HSV Kopyala"
+
+msgid "Copy CMYK"
+msgstr "CMYK Kopyala"
+
+# Global Menu — View
+msgid "View"
+msgstr "Görünüm"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Canlı Monet"

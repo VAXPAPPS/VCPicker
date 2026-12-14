@@ -1,0 +1,100 @@
+# VCPicker — Danish Translation (da_DK)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Studie for Farveharmoni"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTIV FARVE"
+
+msgid "Pick Screen"
+msgstr "Vælg fra skærm"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRASTTILGÆNGELIGHED"
+
+msgid "On White"
+msgstr "På hvid"
+
+msgid "On Black"
+msgstr "På sort"
+
+msgid "{level} PASS"
+msgstr "{level} BESTÅET"
+
+msgid "{level} FAIL"
+msgstr "{level} IKKE BESTÅET"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONISK FARVEPALET"
+
+msgid "Base"
+msgstr "Basis"
+
+msgid "Complement"
+msgstr "Komplementær"
+
+msgid "Analog +30°"
+msgstr "Analog +30°"
+
+msgid "Analog -30°"
+msgstr "Analog -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fil"
+
+msgid "Pick Color from Screen"
+msgstr "Vælg farve fra skærm"
+
+msgid "Quit"
+msgstr "Afslut"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "Copy HEX"
+msgstr "Kopiér HEX"
+
+msgid "Copy RGB"
+msgstr "Kopiér RGB"
+
+msgid "Copy HSL"
+msgstr "Kopiér HSL"
+
+msgid "Copy HSV"
+msgstr "Kopiér HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopiér CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Vis"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lyst"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørkt"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"

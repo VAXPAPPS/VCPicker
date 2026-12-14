@@ -1,0 +1,100 @@
+# VCPicker — Hungarian Translation (hu_HU)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Színharmónia Stúdió"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTÍV SZÍN"
+
+msgid "Pick Screen"
+msgstr "Választás képernyőről"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRASZT AKADÁLYMENTESSÉG"
+
+msgid "On White"
+msgstr "Fehér alapon"
+
+msgid "On Black"
+msgstr "Fekete alapon"
+
+msgid "{level} PASS"
+msgstr "{level} MEGFELELT"
+
+msgid "{level} FAIL"
+msgstr "{level} NEM FELELT MEG"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMÓNIKUS SZÍNPALETTA"
+
+msgid "Base"
+msgstr "Alapszín"
+
+msgid "Complement"
+msgstr "Komplementer"
+
+msgid "Analog +30°"
+msgstr "Analóg +30°"
+
+msgid "Analog -30°"
+msgstr "Analóg -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fájl"
+
+msgid "Pick Color from Screen"
+msgstr "Szín kiválasztása a képernyőről"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Szerkesztés"
+
+msgid "Copy HEX"
+msgstr "HEX másolása"
+
+msgid "Copy RGB"
+msgstr "RGB másolása"
+
+msgid "Copy HSL"
+msgstr "HSL másolása"
+
+msgid "Copy HSV"
+msgstr "HSV másolása"
+
+msgid "Copy CMYK"
+msgstr "CMYK másolása"
+
+# Global Menu — View
+msgid "View"
+msgstr "Nézet"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live Monet"
+msgstr "Téma: Élő Monet"

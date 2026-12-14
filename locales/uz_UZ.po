@@ -1,0 +1,100 @@
+# VCPicker — Uzbek Translation (uz_UZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Ranglar uygʻunligi studiyasi"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "FAOL RANG"
+
+msgid "Pick Screen"
+msgstr "Ekrandan tanlash"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRAST QULAYLIGI"
+
+msgid "On White"
+msgstr "Oq fonda"
+
+msgid "On Black"
+msgstr "Qora fonda"
+
+msgid "{level} PASS"
+msgstr "{level} OʻTDI"
+
+msgid "{level} FAIL"
+msgstr "{level} OʻTMADI"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "UYGʻUN RANG PALITRASI"
+
+msgid "Base"
+msgstr "Asosiy"
+
+msgid "Complement"
+msgstr "Toʻldiruvchi"
+
+msgid "Analog +30°"
+msgstr "Oʻxshash +30°"
+
+msgid "Analog -30°"
+msgstr "Oʻxshash -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fayl"
+
+msgid "Pick Color from Screen"
+msgstr "Ekrandan rang tanlash"
+
+msgid "Quit"
+msgstr "Chiqish"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Copy HEX"
+msgstr "HEX nusxalash"
+
+msgid "Copy RGB"
+msgstr "RGB nusxalash"
+
+msgid "Copy HSL"
+msgstr "HSL nusxalash"
+
+msgid "Copy HSV"
+msgstr "HSV nusxalash"
+
+msgid "Copy CMYK"
+msgstr "CMYK nusxalash"
+
+# Global Menu — View
+msgid "View"
+msgstr "Ko'rinish"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live Monet"
+msgstr "Mavzu: Jonli Monet"

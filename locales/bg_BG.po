@@ -1,0 +1,100 @@
+# VCPicker — Bulgarian Translation (bg_BG)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Студио за цветна хармония"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "АКТИВЕН ЦВЯТ"
+
+msgid "Pick Screen"
+msgstr "Вземи от екрана"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 ДОСТЪПНОСТ НА КОНТРАСТА"
+
+msgid "On White"
+msgstr "Върху бяло"
+
+msgid "On Black"
+msgstr "Върху черно"
+
+msgid "{level} PASS"
+msgstr "{level} УСПЕХ"
+
+msgid "{level} FAIL"
+msgstr "{level} НЕУСПЕХ"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "ХАРМОНИЧНА ЦВЕТОВА ПАЛИТРА"
+
+msgid "Base"
+msgstr "Основен"
+
+msgid "Complement"
+msgstr "Допълващ"
+
+msgid "Analog +30°"
+msgstr "Аналогов +30°"
+
+msgid "Analog -30°"
+msgstr "Аналогов -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Файл"
+
+msgid "Pick Color from Screen"
+msgstr "Избери цвят от екрана"
+
+msgid "Quit"
+msgstr "Изход"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Редактиране"
+
+msgid "Copy HEX"
+msgstr "Копирай HEX"
+
+msgid "Copy RGB"
+msgstr "Копирай RGB"
+
+msgid "Copy HSL"
+msgstr "Копирай HSL"
+
+msgid "Copy HSV"
+msgstr "Копирай HSV"
+
+msgid "Copy CMYK"
+msgstr "Копирай CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Изглед"
+
+msgid "Theme: System"
+msgstr "Тема: Системна"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тъмна"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Жив Моне"

@@ -49,3 +49,7 @@ endif
 subdir('data')
 subdir('src')
 
+install_subdir('locales',
+  install_dir: get_option('datadir') / 'vcpicker',
+)
+

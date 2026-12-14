@@ -1,0 +1,100 @@
+# VCPicker — Filipino Translation (fil_PH)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Estudio ng Harmoniya ng Kulay"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTIBONG KULAY"
+
+msgid "Pick Screen"
+msgstr "Pumili sa Screen"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 ACCESSIBILITY NG KONTRAST"
+
+msgid "On White"
+msgstr "Sa Puti"
+
+msgid "On Black"
+msgstr "Sa Itim"
+
+msgid "{level} PASS"
+msgstr "{level} PASADO"
+
+msgid "{level} FAIL"
+msgstr "{level} BAGSAK"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONYOSONG PALETA NG KULAY"
+
+msgid "Base"
+msgstr "Batayan"
+
+msgid "Complement"
+msgstr "Katuwang"
+
+msgid "Analog +30°"
+msgstr "Kahawig +30°"
+
+msgid "Analog -30°"
+msgstr "Kahawig -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "File"
+
+msgid "Pick Color from Screen"
+msgstr "Pumili ng Kulay mula sa Screen"
+
+msgid "Quit"
+msgstr "Isara"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "I-edit"
+
+msgid "Copy HEX"
+msgstr "Kopyahin ang HEX"
+
+msgid "Copy RGB"
+msgstr "Kopyahin ang RGB"
+
+msgid "Copy HSL"
+msgstr "Kopyahin ang HSL"
+
+msgid "Copy HSV"
+msgstr "Kopyahin ang HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopyahin ang CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Tingnan"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"

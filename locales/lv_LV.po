@@ -1,0 +1,100 @@
+# VCPicker — Latvian Translation (lv_LV)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Krāsu harmonijas studija"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTĪVĀ KRĀSA"
+
+msgid "Pick Screen"
+msgstr "Atlasīt no ekrāna"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRASTA PIEKĻŪSTAMĪBA"
+
+msgid "On White"
+msgstr "Uz balta"
+
+msgid "On Black"
+msgstr "Uz melna"
+
+msgid "{level} PASS"
+msgstr "{level} ATBILST"
+
+msgid "{level} FAIL"
+msgstr "{level} NEATBILST"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONISKA KRĀSU PALETE"
+
+msgid "Base"
+msgstr "Pamata"
+
+msgid "Complement"
+msgstr "Papildkrāsa"
+
+msgid "Analog +30°"
+msgstr "Analogā +30°"
+
+msgid "Analog -30°"
+msgstr "Analogā -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fails"
+
+msgid "Pick Color from Screen"
+msgstr "Atlasīt krāsu no ekrāna"
+
+msgid "Quit"
+msgstr "Iziet"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Rediģēt"
+
+msgid "Copy HEX"
+msgstr "Kopēt HEX"
+
+msgid "Copy RGB"
+msgstr "Kopēt RGB"
+
+msgid "Copy HSL"
+msgstr "Kopēt HSL"
+
+msgid "Copy HSV"
+msgstr "Kopēt HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopēt CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Skats"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēma"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live Monet"
+msgstr "Motīvs: Dzīvais Monet"

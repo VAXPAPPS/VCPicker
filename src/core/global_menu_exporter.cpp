@@ -2,6 +2,7 @@
 /// @brief Sovereign D-Bus Global Menu exporter implementation for VCPicker.
 
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #include <chrono>
 #include <cstring>
@@ -114,27 +115,27 @@ MenuNode build_menu_tree(const GlobalMenuState& st) {
     root.id = 0;
 
     // 1. File
-    root.children.push_back(make_sub(1, "File", {
-        make_item(101, "Pick Color from Screen", A::PickScreen, {"Control", "P"}),
+    root.children.push_back(make_sub(1, i18n::tr("File"), {
+        make_item(101, i18n::tr("Pick Color from Screen"), A::PickScreen, {"Control", "P"}),
         make_sep(190),
-        make_item(102, "Quit",                   A::QuitApp,    {"Control", "Q"}),
+        make_item(102, i18n::tr("Quit"),                   A::QuitApp,    {"Control", "Q"}),
     }));
 
     // 2. Edit
-    root.children.push_back(make_sub(2, "Edit", {
-        make_item(201, "Copy HEX",  A::CopyHex,  {"Control", "1"}),
-        make_item(202, "Copy RGB",  A::CopyRgb,  {"Control", "2"}),
-        make_item(203, "Copy HSL",  A::CopyHsl,  {"Control", "3"}),
-        make_item(204, "Copy HSV",  A::CopyHsv,  {"Control", "4"}),
-        make_item(205, "Copy CMYK", A::CopyCmyk, {"Control", "5"}),
+    root.children.push_back(make_sub(2, i18n::tr("Edit"), {
+        make_item(201, i18n::tr("Copy HEX"),  A::CopyHex,  {"Control", "1"}),
+        make_item(202, i18n::tr("Copy RGB"),  A::CopyRgb,  {"Control", "2"}),
+        make_item(203, i18n::tr("Copy HSL"),  A::CopyHsl,  {"Control", "3"}),
+        make_item(204, i18n::tr("Copy HSV"),  A::CopyHsv,  {"Control", "4"}),
+        make_item(205, i18n::tr("Copy CMYK"), A::CopyCmyk, {"Control", "5"}),
     }));
 
     // 3. View
-    root.children.push_back(make_sub(3, "View", {
-        make_item(301, "Theme: System",     A::ThemeSystem, {}, true, true, st.theme_mode == 0),
-        make_item(302, "Theme: Light",      A::ThemeLight,  {}, true, true, st.theme_mode == 1),
-        make_item(303, "Theme: Dark",       A::ThemeDark,   {}, true, true, st.theme_mode == 2),
-        make_item(304, "Theme: Live Monet", A::ThemeLive,   {}, true, true, st.theme_mode == 3),
+    root.children.push_back(make_sub(3, i18n::tr("View"), {
+        make_item(301, i18n::tr("Theme: System"),     A::ThemeSystem, {}, true, true, st.theme_mode == 0),
+        make_item(302, i18n::tr("Theme: Light"),      A::ThemeLight,  {}, true, true, st.theme_mode == 1),
+        make_item(303, i18n::tr("Theme: Dark"),       A::ThemeDark,   {}, true, true, st.theme_mode == 2),
+        make_item(304, i18n::tr("Theme: Live Monet"), A::ThemeLive,   {}, true, true, st.theme_mode == 3),
     }));
 
     return root;

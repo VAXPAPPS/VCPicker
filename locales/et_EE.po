@@ -1,0 +1,100 @@
+# VCPicker — Estonian Translation (et_EE)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Värviharmoonia stuudio"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTIIVNE VÄRV"
+
+msgid "Pick Screen"
+msgstr "Vali ekraanilt"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRASTI LIGIPÄÄSETAVUS"
+
+msgid "On White"
+msgstr "Valgel taustal"
+
+msgid "On Black"
+msgstr "Mustal taustal"
+
+msgid "{level} PASS"
+msgstr "{level} LÄBITUD"
+
+msgid "{level} FAIL"
+msgstr "{level} EBAÕNNESTUNUD"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMOONILINE VÄRVIPALETT"
+
+msgid "Base"
+msgstr "Põhivärv"
+
+msgid "Complement"
+msgstr "Täiendvärv"
+
+msgid "Analog +30°"
+msgstr "Analoogne +30°"
+
+msgid "Analog -30°"
+msgstr "Analoogne -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fail"
+
+msgid "Pick Color from Screen"
+msgstr "Vali värv ekraanilt"
+
+msgid "Quit"
+msgstr "Välju"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Redigeeri"
+
+msgid "Copy HEX"
+msgstr "Kopeeri HEX"
+
+msgid "Copy RGB"
+msgstr "Kopeeri RGB"
+
+msgid "Copy HSL"
+msgstr "Kopeeri HSL"
+
+msgid "Copy HSV"
+msgstr "Kopeeri HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopeeri CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Vaade"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteem"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live Monet"
+msgstr "Teema: Reaalajas Monet"

@@ -1,0 +1,100 @@
+# VCPicker — Dutch Translation (nl_NL)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Kleurharmoniestudio"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "ACTIEVE KLEUR"
+
+msgid "Pick Screen"
+msgstr "Van scherm kiezen"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 CONTRASTTOEGANKELIJKHEID"
+
+msgid "On White"
+msgstr "Op wit"
+
+msgid "On Black"
+msgstr "Op zwart"
+
+msgid "{level} PASS"
+msgstr "{level} GESLAAGD"
+
+msgid "{level} FAIL"
+msgstr "{level} GEZAKT"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONIEUS KLEURENPALET"
+
+msgid "Base"
+msgstr "Basis"
+
+msgid "Complement"
+msgstr "Complementair"
+
+msgid "Analog +30°"
+msgstr "Analoog +30°"
+
+msgid "Analog -30°"
+msgstr "Analoog -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Bestand"
+
+msgid "Pick Color from Screen"
+msgstr "Kleur van scherm kiezen"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Copy HEX"
+msgstr "HEX kopiëren"
+
+msgid "Copy RGB"
+msgstr "RGB kopiëren"
+
+msgid "Copy HSL"
+msgstr "HSL kopiëren"
+
+msgid "Copy HSV"
+msgstr "HSV kopiëren"
+
+msgid "Copy CMYK"
+msgstr "CMYK kopiëren"
+
+# Global Menu — View
+msgid "View"
+msgstr "Beeld"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live Monet"
+msgstr "Thema: Live Monet"

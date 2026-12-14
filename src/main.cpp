@@ -1,6 +1,7 @@
 /// @file main.cpp
 /// @brief VCPicker — Desktop Reactive Color Studio Main Entrypoint.
 
+#include "core/i18n.hpp"
 #include "enki/app/app.hpp"
 #include "ui/vcpicker_app.hpp"
 #include <iostream>
@@ -10,8 +11,10 @@ int main(int argc, char** argv) {
     std::cout << "  VCPicker — ENKI Desktop Color Studio (VAXP OS)\n";
     std::cout << "================================================\n";
 
+    vcpicker::i18n::initialize();
+
     enki::AppConfig config;
-    config.title       = "VCPicker";
+    config.title       = vcpicker::i18n::tr("VCPicker");
     config.width       = 440;
     config.height      = 730;
     config.resizable   = false;

@@ -1,0 +1,100 @@
+# VCPicker — Romanian Translation (ro_RO)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Studio de Armonie Cromatică"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "CULOARE ACTIVĂ"
+
+msgid "Pick Screen"
+msgstr "Alege de pe ecran"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "ACCESIBILITATE CONTRAST WCAG 2.1"
+
+msgid "On White"
+msgstr "Pe alb"
+
+msgid "On Black"
+msgstr "Pe negru"
+
+msgid "{level} PASS"
+msgstr "{level} ADMIS"
+
+msgid "{level} FAIL"
+msgstr "{level} RESPINS"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "PALETĂ DE CULORI ARMONIOASĂ"
+
+msgid "Base"
+msgstr "De bază"
+
+msgid "Complement"
+msgstr "Complementară"
+
+msgid "Analog +30°"
+msgstr "Analogă +30°"
+
+msgid "Analog -30°"
+msgstr "Analogă -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Fișier"
+
+msgid "Pick Color from Screen"
+msgstr "Alege culoarea de pe ecran"
+
+msgid "Quit"
+msgstr "Ieșire"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Editare"
+
+msgid "Copy HEX"
+msgstr "Copiază HEX"
+
+msgid "Copy RGB"
+msgstr "Copiază RGB"
+
+msgid "Copy HSL"
+msgstr "Copiază HSL"
+
+msgid "Copy HSV"
+msgstr "Copiază HSV"
+
+msgid "Copy CMYK"
+msgstr "Copiază CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Vizualizare"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live Monet"
+msgstr "Temă: Monet dinamic"

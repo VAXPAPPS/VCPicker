@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=VCPicker
 Comment=Advanced precision color picker and contrast checker
-Exec=/usr/bin/vcpicker
+Exec=vcpicker
 Icon=org.vaxp.ColorPicker
 Terminal=false
 Type=Application

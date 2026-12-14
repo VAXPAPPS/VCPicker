@@ -1,0 +1,100 @@
+# VCPicker — Bengali Translation (bn_BD)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — রঙের সামঞ্জস্য স্টুডিও"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "সক্রিয় রঙ"
+
+msgid "Pick Screen"
+msgstr "স্ক্রিন থেকে নিন"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 কনট্রাস্ট অ্যাক্সেসিবিলিটি"
+
+msgid "On White"
+msgstr "সাদার ওপর"
+
+msgid "On Black"
+msgstr "কালোর ওপর"
+
+msgid "{level} PASS"
+msgstr "{level} উত্তীর্ণ"
+
+msgid "{level} FAIL"
+msgstr "{level} অনুত্তীর্ণ"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "সামঞ্জস্যপূর্ণ রঙের প্যালেট"
+
+msgid "Base"
+msgstr "মূল"
+
+msgid "Complement"
+msgstr "পরিপূরক"
+
+msgid "Analog +30°"
+msgstr "সদৃশ +30°"
+
+msgid "Analog -30°"
+msgstr "সদৃশ -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "ফাইল"
+
+msgid "Pick Color from Screen"
+msgstr "স্ক্রিন থেকে রঙ বাছুন"
+
+msgid "Quit"
+msgstr "প্রস্থান"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+msgid "Copy HEX"
+msgstr "HEX কপি করুন"
+
+msgid "Copy RGB"
+msgstr "RGB কপি করুন"
+
+msgid "Copy HSL"
+msgstr "HSL কপি করুন"
+
+msgid "Copy HSV"
+msgstr "HSV কপি করুন"
+
+msgid "Copy CMYK"
+msgstr "CMYK কপি করুন"
+
+# Global Menu — View
+msgid "View"
+msgstr "দৃশ্য"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live Monet"
+msgstr "থিম: লাইভ মনেট"

@@ -1,0 +1,100 @@
+# VCPicker — Swedish Translation (sv_SE)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Färgharmonistudio"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "AKTIV FÄRG"
+
+msgid "Pick Screen"
+msgstr "Välj från skärm"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "WCAG 2.1 KONTRASTTILLGÄNGLIGHET"
+
+msgid "On White"
+msgstr "På vitt"
+
+msgid "On Black"
+msgstr "På svart"
+
+msgid "{level} PASS"
+msgstr "{level} GODKÄND"
+
+msgid "{level} FAIL"
+msgstr "{level} UNDERSKRIDEN"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "HARMONISK FÄRGPALETT"
+
+msgid "Base"
+msgstr "Bas"
+
+msgid "Complement"
+msgstr "Komplement"
+
+msgid "Analog +30°"
+msgstr "Analog +30°"
+
+msgid "Analog -30°"
+msgstr "Analog -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Arkiv"
+
+msgid "Pick Color from Screen"
+msgstr "Hämta färg från skärmen"
+
+msgid "Quit"
+msgstr "Avsluta"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Redigera"
+
+msgid "Copy HEX"
+msgstr "Kopiera HEX"
+
+msgid "Copy RGB"
+msgstr "Kopiera RGB"
+
+msgid "Copy HSL"
+msgstr "Kopiera HSL"
+
+msgid "Copy HSV"
+msgstr "Kopiera HSV"
+
+msgid "Copy CMYK"
+msgstr "Kopiera CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Visa"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Ljust"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mörkt"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"

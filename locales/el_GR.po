@@ -1,0 +1,100 @@
+# VCPicker — Greek Translation (el_GR)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Στούντιο Αρμονίας Χρωμάτων"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "ΕΝΕΡΓΟ ΧΡΩΜΑ"
+
+msgid "Pick Screen"
+msgstr "Επιλογή από οθόνη"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ ΑΝΤΙΘΕΣΗΣ WCAG 2.1"
+
+msgid "On White"
+msgstr "Σε λευκό"
+
+msgid "On Black"
+msgstr "Σε μαύρο"
+
+msgid "{level} PASS"
+msgstr "{level} ΕΠΙΤΥΧΙΑ"
+
+msgid "{level} FAIL"
+msgstr "{level} ΑΠΟΤΥΧΙΑ"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "ΑΡΜΟΝΙΚΗ ΧΡΩΜΑΤΙΚΗ ΠΑΛΕΤΑ"
+
+msgid "Base"
+msgstr "Βάση"
+
+msgid "Complement"
+msgstr "Συμπληρωματικό"
+
+msgid "Analog +30°"
+msgstr "Ανάλογο +30°"
+
+msgid "Analog -30°"
+msgstr "Ανάλογο -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Αρχείο"
+
+msgid "Pick Color from Screen"
+msgstr "Επιλογή χρώματος από την οθόνη"
+
+msgid "Quit"
+msgstr "Έξοδος"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Copy HEX"
+msgstr "Αντιγραφή HEX"
+
+msgid "Copy RGB"
+msgstr "Αντιγραφή RGB"
+
+msgid "Copy HSL"
+msgstr "Αντιγραφή HSL"
+
+msgid "Copy HSV"
+msgstr "Αντιγραφή HSV"
+
+msgid "Copy CMYK"
+msgstr "Αντιγραφή CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Προβολή"
+
+msgid "Theme: System"
+msgstr "Θέμα: Σύστημα"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live Monet"
+msgstr "Θέμα: Ζωντανό Monet"

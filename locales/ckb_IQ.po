@@ -1,0 +1,100 @@
+# VCPicker — Central Kurdish Translation (ckb_IQ)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — ستۆدیۆی هاوئاهەنگیی ڕەنگ"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "ڕەنگی چالاک"
+
+msgid "Pick Screen"
+msgstr "هەڵبژاردن لە شاشە"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "دەستپێگەیشتنی دژایەتیی WCAG 2.1"
+
+msgid "On White"
+msgstr "لەسەر سپی"
+
+msgid "On Black"
+msgstr "لەسەر ڕەش"
+
+msgid "{level} PASS"
+msgstr "{level} سەرکەوتوو"
+
+msgid "{level} FAIL"
+msgstr "{level} شکست"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "پالێتی ڕەنگی هاوئاهەنگ"
+
+msgid "Base"
+msgstr "بنەڕەتی"
+
+msgid "Complement"
+msgstr "تەواوکەر"
+
+msgid "Analog +30°"
+msgstr "هاوشێوە +30°"
+
+msgid "Analog -30°"
+msgstr "هاوشێوە -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "پەڕگە"
+
+msgid "Pick Color from Screen"
+msgstr "هەڵبژاردنی ڕەنگ لە شاشەوە"
+
+msgid "Quit"
+msgstr "دەرچوون"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "دەستکاری"
+
+msgid "Copy HEX"
+msgstr "لەبەرگرتنەوەی HEX"
+
+msgid "Copy RGB"
+msgstr "لەبەرگرتنەوەی RGB"
+
+msgid "Copy HSL"
+msgstr "لەبەرگرتنەوەی HSL"
+
+msgid "Copy HSV"
+msgstr "لەبەرگرتنەوەی HSV"
+
+msgid "Copy CMYK"
+msgstr "لەبەرگرتنەوەی CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "پیشاندان"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live Monet"
+msgstr "ڕووکار: مۆنێتی زیندوو"

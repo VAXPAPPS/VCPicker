@@ -1,0 +1,100 @@
+# VCPicker — Ukrainian Translation (uk_UA)
+msgid ""
+msgstr ""
+"Project-Id-Version: vcpicker 0.1.0\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "VCPicker"
+msgstr "VCPicker"
+
+msgid "VCPicker — Color Harmony Studio"
+msgstr "VCPicker — Студія колірної гармонії"
+
+# Hero Preview Card
+msgid "ACTIVE COLOR"
+msgstr "АКТИВНИЙ КОЛІР"
+
+msgid "Pick Screen"
+msgstr "Взяти з екрана"
+
+# WCAG Contrast Card
+msgid "WCAG 2.1 CONTRAST ACCESSIBILITY"
+msgstr "ДОСТУПНІСТЬ КОНТРАСТУ WCAG 2.1"
+
+msgid "On White"
+msgstr "На білому"
+
+msgid "On Black"
+msgstr "На чорному"
+
+msgid "{level} PASS"
+msgstr "{level} ПРОЙДЕНО"
+
+msgid "{level} FAIL"
+msgstr "{level} НЕ ПРОЙДЕНО"
+
+# Harmonious Palette
+msgid "HARMONIOUS COLOR PALETTE"
+msgstr "ГАРМОНІЙНА ПАЛІТРА КОЛЬОРІВ"
+
+msgid "Base"
+msgstr "Базовий"
+
+msgid "Complement"
+msgstr "Доповняльний"
+
+msgid "Analog +30°"
+msgstr "Аналоговий +30°"
+
+msgid "Analog -30°"
+msgstr "Аналоговий -30°"
+
+# Global Menu — File
+msgid "File"
+msgstr "Файл"
+
+msgid "Pick Color from Screen"
+msgstr "Вибрати колір з екрана"
+
+msgid "Quit"
+msgstr "Вийти"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "Редагувати"
+
+msgid "Copy HEX"
+msgstr "Копіювати HEX"
+
+msgid "Copy RGB"
+msgstr "Копіювати RGB"
+
+msgid "Copy HSL"
+msgstr "Копіювати HSL"
+
+msgid "Copy HSV"
+msgstr "Копіювати HSV"
+
+msgid "Copy CMYK"
+msgstr "Копіювати CMYK"
+
+# Global Menu — View
+msgid "View"
+msgstr "Вигляд"
+
+msgid "Theme: System"
+msgstr "Тема: Системна"
+
+msgid "Theme: Light"
+msgstr "Тема: Світла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Темна"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Живий Monet"
